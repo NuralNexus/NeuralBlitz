@@ -1,0 +1,311 @@
+{
+  "schema": "NB-MODEL-INVENTORY/0.1",
+  "date": "2026-12-15",
+  "state": "runner-advertised; inference unverified",
+  "count": 50,
+  "unique": 50,
+  "vision_flags": 4,
+  "projection_names": 4,
+  "models": [
+    {
+      "id": "MioTTS-0_1B-Q8_0",
+      "object": "model",
+      "size_gb": 0.12,
+      "has_vision": false
+    },
+    {
+      "id": "MioTTS-0_1B-BF16",
+      "object": "model",
+      "size_gb": 0.22,
+      "has_vision": false
+    },
+    {
+      "id": "MioTTS-0_4B-Q6_K",
+      "object": "model",
+      "size_gb": 0.28,
+      "has_vision": false
+    },
+    {
+      "id": "ruvltra-claude-code-0_5b-q4_k_m",
+      "object": "model",
+      "size_gb": 0.37,
+      "has_vision": false
+    },
+    {
+      "id": "Llama-OuteTTS-1_0-1B-Q2_K",
+      "object": "model",
+      "size_gb": 0.55,
+      "has_vision": false
+    },
+    {
+      "id": "hunyuan-q2_0",
+      "object": "model",
+      "size_gb": 0.56,
+      "has_vision": false
+    },
+    {
+      "id": "LFM2_5-1_2B-Z-Image-Engineer-V4-Q3_K_M",
+      "object": "model",
+      "size_gb": 0.56,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-IQ2_XS",
+      "object": "model",
+      "size_gb": 0.61,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-IQ2_XXS",
+      "object": "model",
+      "size_gb": 0.61,
+      "has_vision": false
+    },
+    {
+      "id": "Llama-OuteTTS-1_0-1B-Q3_K_S",
+      "object": "model",
+      "size_gb": 0.61,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-IQ2_S",
+      "object": "model",
+      "size_gb": 0.62,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-Q2_K_S",
+      "object": "model",
+      "size_gb": 0.63,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-IQ3_S",
+      "object": "model",
+      "size_gb": 0.64,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-Q2_K",
+      "object": "model",
+      "size_gb": 0.64,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-Q3_K_S",
+      "object": "model",
+      "size_gb": 0.64,
+      "has_vision": false
+    },
+    {
+      "id": "LFM2_5-1_2B-Thinking-Q4_0",
+      "object": "model",
+      "size_gb": 0.65,
+      "has_vision": false
+    },
+    {
+      "id": "LFM2_5-VL-1_6B-Q4_0",
+      "object": "model",
+      "size_gb": 0.65,
+      "has_vision": true
+    },
+    {
+      "id": "Llama-OuteTTS-1_0-1B-Q3_K_M",
+      "object": "model",
+      "size_gb": 0.65,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-IQ4_NL",
+      "object": "model",
+      "size_gb": 0.67,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-IQ4_XS",
+      "object": "model",
+      "size_gb": 0.67,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-Q3_K_M",
+      "object": "model",
+      "size_gb": 0.67,
+      "has_vision": false
+    },
+    {
+      "id": "LFM2_5-1_2B-Instruct-Q4_K_M",
+      "object": "model",
+      "size_gb": 0.68,
+      "has_vision": false
+    },
+    {
+      "id": "LFM2_5-1_2B-Thinking-Q4_K_M",
+      "object": "model",
+      "size_gb": 0.68,
+      "has_vision": false
+    },
+    {
+      "id": "Llama-OuteTTS-1_0-1B-Q3_K_L",
+      "object": "model",
+      "size_gb": 0.69,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-Q3_K_L",
+      "object": "model",
+      "size_gb": 0.7,
+      "has_vision": false
+    },
+    {
+      "id": "MioTTS-1_2B-Q4_K_M",
+      "object": "model",
+      "size_gb": 0.7,
+      "has_vision": false
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q2_k",
+      "object": "model",
+      "size_gb": 0.7,
+      "has_vision": false
+    },
+    {
+      "id": "Llama-OuteTTS-1_0-1B-Q4_0",
+      "object": "model",
+      "size_gb": 0.73,
+      "has_vision": false
+    },
+    {
+      "id": "Ministral-3-3B-Instruct-2512-BF16-mmproj",
+      "object": "model",
+      "size_gb": 0.78,
+      "has_vision": false
+    },
+    {
+      "id": "Ministral-3-3B-Reasoning-2512-BF16-mmproj",
+      "object": "model",
+      "size_gb": 0.78,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-4B-VL-it-Gemini-Pro-Heretic-Uncensored-Thinking_mmproj_f16",
+      "object": "model",
+      "size_gb": 0.79,
+      "has_vision": false
+    },
+    {
+      "id": "LFM2_5-1_2B-Instruct-Q5_K_M",
+      "object": "model",
+      "size_gb": 0.79,
+      "has_vision": false
+    },
+    {
+      "id": "gemma-3-12b-it-uncensored_mmproj-f16",
+      "object": "model",
+      "size_gb": 0.8,
+      "has_vision": false
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q3_k_m",
+      "object": "model",
+      "size_gb": 0.86,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-1B-it-GLM-4_7-Flash-Heretic-Uncensored-Thinking_i1-Q6_K",
+      "object": "model",
+      "size_gb": 0.94,
+      "has_vision": false
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q4_0",
+      "object": "model",
+      "size_gb": 0.99,
+      "has_vision": false
+    },
+    {
+      "id": "Qwen3VL-2B-Thinking-Q4_K_M",
+      "object": "model",
+      "size_gb": 1.03,
+      "has_vision": true
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q4_k_m",
+      "object": "model",
+      "size_gb": 1.04,
+      "has_vision": false
+    },
+    {
+      "id": "ggml-model-i2_s",
+      "object": "model",
+      "size_gb": 1.11,
+      "has_vision": false
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q5_0",
+      "object": "model",
+      "size_gb": 1.17,
+      "has_vision": false
+    },
+    {
+      "id": "MioTTS-1_2B-Q8_0",
+      "object": "model",
+      "size_gb": 1.18,
+      "has_vision": false
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q5_k_m",
+      "object": "model",
+      "size_gb": 1.2,
+      "has_vision": false
+    },
+    {
+      "id": "qwen2_5-1_5b-instruct-q6_k",
+      "object": "model",
+      "size_gb": 1.36,
+      "has_vision": false
+    },
+    {
+      "id": "Gemma-3-4B-VL-it-Gemini-Pro-Heretic-Uncensored-Thinking_Q2_k",
+      "object": "model",
+      "size_gb": 1.61,
+      "has_vision": false
+    },
+    {
+      "id": "Olmo-3-7B-Think-UD-IQ1_S",
+      "object": "model",
+      "size_gb": 1.81,
+      "has_vision": false
+    },
+    {
+      "id": "Jan-v3-4b-base-instruct-Q3_K_S",
+      "object": "model",
+      "size_gb": 1.91,
+      "has_vision": false
+    },
+    {
+      "id": "ggml-model-Q4_K_S",
+      "object": "model",
+      "size_gb": 1.95,
+      "has_vision": true
+    },
+    {
+      "id": "Jan-v3-4b-base-instruct-Q3_K_M",
+      "object": "model",
+      "size_gb": 2.09,
+      "has_vision": false
+    },
+    {
+      "id": "Qwen3-4B-IQ4_XS",
+      "object": "model",
+      "size_gb": 2.11,
+      "has_vision": false
+    },
+    {
+      "id": "gemma-3-12b-it-UD-IQ1_S",
+      "object": "model",
+      "size_gb": 2.85,
+      "has_vision": true
+    }
+  ]
+}
