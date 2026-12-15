@@ -1,0 +1,35 @@
+{
+  "schema": "NB-QUAL-RESULT/0.1",
+  "milestone": "NB-ICS/0.3",
+  "date": "2026-12-15",
+  "host": "nbus-x",
+  "platform": "Linux",
+  "python": "3.14.4",
+  "source_commit": "c177534a80f424338be4002a414ffbc28711b0c3",
+  "source_blob": "3aab6958832170fd9e62eb9c9f7a8b37aea83772",
+  "executed_source_sha256": "b07ecc74ebe459625fd09ac00184b30a49e95bf7d569bb5a4bd43b5a8cb08270",
+  "tests": 8,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "exit_code": 0,
+  "test_seconds": 0.019,
+  "remote_ms": 1658,
+  "scope": "isolated reference primitives; not production subsystem qualification",
+  "test_names": [
+    "test_arithmetic",
+    "test_atomic_consume_and_replay",
+    "test_file",
+    "test_invalid_json",
+    "test_json",
+    "test_numeric",
+    "test_rollback",
+    "test_sha256"
+  ],
+  "limitations": [
+    "single runtime",
+    "unsigned connector-observed receipt",
+    "no production integration",
+    "source transfer via heredoc normalizes final newline"
+  ]
+}
