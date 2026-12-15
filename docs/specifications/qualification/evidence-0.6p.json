@@ -1,0 +1,20 @@
+{
+  "source_commit": "24cb15b393a5b85aee64e03967686df611cd0797",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 1637
+  },
+  "output": "4fdf1c573ed21dd12ba0c8656f29333f67581cb8fe2606bee6a9a20839d63bec  /tmp/tmp.zim98VeIiy/p.py\ntest_active (__main__.Tests.test_active) ... ok\ntest_atomic_rollback (__main__.Tests.test_atomic_rollback) ... ok\ntest_chain (__main__.Tests.test_chain) ... ok\ntest_owner (__main__.Tests.test_owner) ... ok\ntest_reorder (__main__.Tests.test_reorder) ... ok\ntest_stale (__main__.Tests.test_stale) ... ok\ntest_truncate (__main__.Tests.test_truncate) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.015s\n\nOK\n\n",
+  "limitations": [
+    "synthetic clock and owner",
+    "no live dispatch or grant integration",
+    "temporary signing key",
+    "anchor supplied by test",
+    "global receipt chain not workflow-specific",
+    "no lease renewal"
+  ]
+}
