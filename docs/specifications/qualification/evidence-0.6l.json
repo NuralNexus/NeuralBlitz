@@ -1,0 +1,23 @@
+{
+  "schema": "NB-TRANSACTIONAL-QUAL/0.1",
+  "source_commit": "20486f7b217deebabfa3fd058e5b3cc68271b37d",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 3486
+  },
+  "output": "de0a3596e644d1bedcdd09b960a9bbb01caab35479f68c814b5e2e6592101fb1  /tmp/tmp.Gl1i6oiZ5r/k.py\ntest_adapter (__main__.Tests.test_adapter) ... ok\ntest_expired (__main__.Tests.test_expired) ... ok\ntest_fallback (__main__.Tests.test_fallback) ... ok\ntest_receipt (__main__.Tests.test_receipt) ... ok\ntest_replay (__main__.Tests.test_replay) ... ok\ntest_timeout (__main__.Tests.test_timeout) ... ok\ntest_worker (__main__.Tests.test_worker) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 1.742s\n\nOK\n\n",
+  "limitations": [
+    "synthetic fixed adapters",
+    "no integrated lease renewal or fencing",
+    "worker proof replay bound only by nonce",
+    "no crash reconciliation",
+    "process group containment not adversarially tested",
+    "no live inference",
+    "manual fallback",
+    "no durable key enrollment"
+  ]
+}

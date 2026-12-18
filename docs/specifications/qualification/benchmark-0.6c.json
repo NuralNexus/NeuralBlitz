@@ -1,0 +1,69 @@
+{
+  "schema": "NB-MODEL-BENCH/0.1",
+  "date": "2026-12-15",
+  "config": {
+    "threads": 2,
+    "gpu_layers": 0,
+    "context": 512,
+    "temperature": 0
+  },
+  "rows": [
+    {
+      "tokens": 3,
+      "prompt": "What is 7 plus 5? Reply only with the number.",
+      "correct": true,
+      "model": "qwen2_5-1_5b-instruct-q4_k_m",
+      "expected": "12",
+      "response": "12",
+      "ms": 439
+    },
+    {
+      "tokens": 3,
+      "prompt": "What is 9 times 8? Reply only with the number.",
+      "correct": true,
+      "model": "qwen2_5-1_5b-instruct-q4_k_m",
+      "expected": "72",
+      "response": "72",
+      "ms": 535
+    },
+    {
+      "tokens": 2,
+      "prompt": "Return only the uppercase word BLUE.",
+      "correct": true,
+      "model": "qwen2_5-1_5b-instruct-q4_k_m",
+      "expected": "BLUE",
+      "response": "BLUE",
+      "ms": 383
+    },
+    {
+      "tokens": 2,
+      "prompt": "Classify a dog as animal or plant. Reply only with the category.",
+      "correct": true,
+      "model": "qwen2_5-1_5b-instruct-q4_k_m",
+      "expected": "animal",
+      "response": "animal",
+      "ms": 596
+    },
+    {
+      "error": "not ready",
+      "model": "qwen2_5-1_5b-instruct-q6_k"
+    },
+    {
+      "error": "not ready",
+      "model": "LFM2_5-1_2B-Instruct-Q4_K_M"
+    },
+    {
+      "error": "not ready",
+      "model": "Jan-v3-4b-base-instruct-Q3_K_M"
+    }
+  ],
+  "exit": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 91797
+  },
+  "limitations": "four simple exact-match prompts per model; no signed grants or routing"
+}

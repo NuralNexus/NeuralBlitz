@@ -1,0 +1,25 @@
+{
+  "schema": "NB-LIVE-GOVERNED/0.1",
+  "date": "2026-12-15",
+  "grant": {
+    "model": "qwen2_5-1_5b-instruct-q4_k_m",
+    "prompt_sha256": "725a6ac2f526e60e7ee3a425c8eba28d0607c66f09b5d47a59ab3158bf0041b3",
+    "budget": 16,
+    "nonce": "trial-1",
+    "expiry": 1797356437,
+    "effect": 0
+  },
+  "grant_signature": "7f35f1da8b2aa8b88eeeac44ad0915fd245845f47d2e424c23c1300c426b22c6da3217107d512d29dafd07d346565441d7c6b6a46fc11ea3ff2e5103aa31f00e",
+  "public_key": "a3dcbbffc39ee58dbd8638a1452e6728c5a502ebe61388f3c57d2c931a1554a4",
+  "receipt": {
+    "grant_sha256": "0e675447a940dbef86e6dca1506337919cd4841e362418f154f3ee0f7f6bb8fb",
+    "response": "72",
+    "correct": true,
+    "ms": 428,
+    "tokens": 3
+  },
+  "receipt_signature": "76425b3dde7c0a045ac382b75619f6ef4aca98bfad1fbaaa69eaa9197611325b574ddb7eda9d38a51724e88b237e6afe5354ede7457c0946a7c795c65507000f",
+  "negative_checks": 3,
+  "receipt_verified": true,
+  "limitations": "single process ephemeral signer, temporary SQLite, fixed prompt and worker, no production authority, no independent signer or cross-runtime verification"
+}

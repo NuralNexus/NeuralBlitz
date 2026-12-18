@@ -1,0 +1,50 @@
+{
+  "schema": "NB-LIVE-FALLBACK/0.1",
+  "public_key": "187157ad3d8c92ef76926cb418a6e29ac207d122b1c009f50015d7ee86130382",
+  "chain": [
+    {
+      "grant": {
+        "model": "LFM2_5-1_2B-Instruct-Q4_K_M",
+        "prompt_sha256": "725a6ac2f526e60e7ee3a425c8eba28d0607c66f09b5d47a59ab3158bf0041b3",
+        "budget": 16,
+        "nonce": "trial-0",
+        "expiry": 1797356508,
+        "effect": 0
+      },
+      "grant_signature": "a3a7ad08f90a76906bdd8e3687c89f27d11e7761bb53fe106fc80d6fdeb0989662dfeb7124208f0d8756f3b785dfdde5462a7da714f6a2688467cdee7f3ae603",
+      "receipt": {
+        "grant_sha256": "ae24a1cb4383c05e90edc556faf3184882dcf750226c8b0586e5d5b1af02f363",
+        "previous": null,
+        "response": "288",
+        "correct": false,
+        "ms": 564,
+        "tokens": 2,
+        "exit_code": 0
+      },
+      "receipt_signature": "20c03963c8c0e33894590d2e07455c60e8f6b0a5b7083caeb73d938a2352b2a0cac509f9290d8d410886a6b956b75d492303bbc7c7eab6e033e5b3d80ab11f0c"
+    },
+    {
+      "grant": {
+        "model": "qwen2_5-1_5b-instruct-q4_k_m",
+        "prompt_sha256": "725a6ac2f526e60e7ee3a425c8eba28d0607c66f09b5d47a59ab3158bf0041b3",
+        "budget": 16,
+        "nonce": "trial-1",
+        "expiry": 1797356513,
+        "effect": 0
+      },
+      "grant_signature": "2053da8f4ce23317d78cb8c7a4ee76911eaa06ec9b2699d9d4efe788f27e938efbc430d17883c703fab8a8367ce4e17d32f7cfe4e8ea001650665af6f29d7e08",
+      "receipt": {
+        "grant_sha256": "459eec33f4509476c4f69ac2695a69bf837320fb138a8fd71230bb04aacf2fd3",
+        "previous": "db830df055d8a71c2e0aba36465143a669a0eecd20c814eeffa469a751ea6e5d",
+        "response": "72",
+        "correct": true,
+        "ms": 430,
+        "tokens": 3,
+        "exit_code": 0
+      },
+      "receipt_signature": "74c102d9eb6edb6259f385ed38a031df1c79442a6835a58270e80c08b06450e021c2a7bb5d4bcfe81c7cd685a58b2ac378a09158d3d09abae22ca1028802cb06"
+    }
+  ],
+  "exit_code": 0,
+  "limitations": "ephemeral signer and temporary database; fixed arithmetic task; no independent trust root"
+}

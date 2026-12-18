@@ -1,0 +1,21 @@
+{
+  "schema": "NB-UNIFIED-QUAL/0.1",
+  "source_commit": "87d493d33748592fbe8f529794769905b350057e",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 2167
+  },
+  "output": "test_chain (persistent_governance_fixed.Tests.test_chain) ... ok\ntest_completion (persistent_governance_fixed.Tests.test_completion) ... ok\ntest_expiry (persistent_governance_fixed.Tests.test_expiry) ... ok\ntest_recovery (persistent_governance_fixed.Tests.test_recovery) ... ok\ntest_reorder (persistent_governance_fixed.Tests.test_reorder) ... ok\ntest_restart (persistent_governance_fixed.Tests.test_restart) ... ok\ntest_revoked (persistent_governance_fixed.Tests.test_revoked) ... ok\ntest_rogue (persistent_governance_fixed.Tests.test_rogue) ... ok\ntest_rotation (persistent_governance_fixed.Tests.test_rotation) ... ok\ntest_tamper (persistent_governance_fixed.Tests.test_tamper) ... ok\ntest_truncate (persistent_governance_fixed.Tests.test_truncate) ... ok\ntest_types (persistent_governance_fixed.Tests.test_types) ... ok\ntest_completed (lease_governance.Tests.test_completed) ... ok\ntest_deadline (lease_governance.Tests.test_deadline) ... ok\ntest_fence (lease_governance.Tests.test_fence) ... ok\ntest_owner (lease_governance.Tests.test_owner) ... ok\ntest_race (lease_governance.Tests.test_race) ... ok\ntest_recovery (lease_governance.Tests.test_recovery) ... ok\ntest_renew (lease_governance.Tests.test_renew) ... ok\ntest_timeout (lease_governance.Tests.test_timeout) ... ok\ntest_error (unified_controller.Tests.test_error) ... ok\ntest_fallback (unified_controller.Tests.test_fallback) ... ok\ntest_model (unified_controller.Tests.test_model) ... ok\ntest_prompt (unified_controller.Tests.test_prompt) ... ok\ntest_replay (unified_controller.Tests.test_replay) ... ok\ntest_success (unified_controller.Tests.test_success) ... ok\ntest_timeout (unified_controller.Tests.test_timeout) ... ok\n\n----------------------------------------------------------------------\nRan 27 tests in 0.538s\n\nOK\n\n",
+  "limitations": [
+    "synthetic subprocess backend",
+    "separate databases not atomic together",
+    "caller supplies backend command and owner",
+    "no actual model dispatch or signed receipts",
+    "timeout does not contain descendants",
+    "fallback manually exercised"
+  ]
+}

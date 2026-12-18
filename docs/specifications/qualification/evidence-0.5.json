@@ -1,0 +1,24 @@
+{
+  "schema": "NB-QUAL-AUTH/0.1",
+  "date": "2026-12-15",
+  "source_commit": "a0224e1b604a8cc0c97df172f4b890c6e4552871",
+  "source_sha256": "db4df8b2b93a1cd8852ff568094c0a99733af3db04ec7c012cda15b9b4e0b6c1",
+  "runtime": "NBUS-X Linux",
+  "cryptography": "46.0.5",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "test_seconds": 0.034,
+  "remote_ms": 2006,
+  "scope": "reference only; status.read E0; ephemeral keys",
+  "limitations": [
+    "cross-runtime signature interoperability not tested",
+    "no production dispatch",
+    "verify and consume separate operations; no atomic revocation/expiry recheck",
+    "restricted JSON encoding not RFC8785",
+    "unsigned evidence receipt",
+    "no durable key management",
+    "prior 0.4 local execution claim not supported by available tool receipts; remote result only confirmed"
+  ]
+}

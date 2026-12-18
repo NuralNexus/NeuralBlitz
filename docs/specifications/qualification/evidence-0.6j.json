@@ -1,0 +1,20 @@
+{
+  "schema": "NB-LEASE-QUAL/0.1",
+  "source_commit": "35ef827406ab276753e399cdbcb7f88c66259ed9",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 1813
+  },
+  "output": "d05bdcb22e05c386b46694e4fff9193c514527d46cf5f5715560423489f02053  /tmp/tmp.7rJyhbyfPt/l.py\ntest_completed (__main__.Tests.test_completed) ... ok\ntest_deadline (__main__.Tests.test_deadline) ... ok\ntest_fence (__main__.Tests.test_fence) ... ok\ntest_owner (__main__.Tests.test_owner) ... ok\ntest_race (__main__.Tests.test_race) ... ok\ntest_recovery (__main__.Tests.test_recovery) ... ok\ntest_renew (__main__.Tests.test_renew) ... ok\ntest_timeout (__main__.Tests.test_timeout) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.236s\n\nOK\n\n",
+  "limitations": [
+    "synthetic clock for ledger tests",
+    "thread concurrency",
+    "timeout test separate from ledger",
+    "no automatic reassignment or external fencing",
+    "no production dispatch"
+  ]
+}

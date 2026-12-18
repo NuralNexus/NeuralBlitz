@@ -1,0 +1,22 @@
+{
+  "schema": "NB-ROUTING-QUAL/0.1",
+  "date": "2026-12-15",
+  "source_commit": "6e879e33fb82f170dfc0c80b89c5df3ab2db7bef",
+  "source_sha256": "914b19f0d6d8d7b14e193e8bb6d01f67f06fa13e8fb15e5e4a1fb058d4323569",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "exit_code": 0,
+  "test_seconds": 0.012,
+  "remote_ms": 1896,
+  "scope": "synthetic backend reference",
+  "limitations": [
+    "no live model dispatch",
+    "timeout exception classification only, no enforced execution deadline",
+    "fallback manually orchestrated in test",
+    "in-memory nonce database",
+    "no strict grant field type validation",
+    "no signed receipts",
+    "no production integration"
+  ]
+}

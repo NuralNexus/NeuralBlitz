@@ -1,0 +1,22 @@
+{
+  "schema": "NB-PROCESS-GOV/0.1",
+  "source_commit": "ec7a8d8b42ad3692310b8dc28e3407cda90f3295",
+  "baseline": "c4f1cbccd6f051cd49431d25018ec39e6678d18e",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 2878
+  },
+  "output": "06d315fa9034776e6e5a7bb5e51f594f46ed4f68e065a9456291ff3dc6dd9934  /tmp/tmp.vABfxlHqxn/persistent_governance_fixed.py\nb7e1cbb86b07370cca2b13fe904f1e1c809521ac40656d21d9508f145756fc68  /tmp/tmp.vABfxlHqxn/process_governance.py\ntest_concurrent (__main__.Tests.test_concurrent) ... ok\ntest_cross_process_replay (__main__.Tests.test_cross_process_replay) ... ok\ntest_killed_worker (__main__.Tests.test_killed_worker) ... ok\ntest_revocation_cross_process (__main__.Tests.test_revocation_cross_process) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 1.289s\n\nOK\n\n",
+  "limitations": [
+    "same OS user, no privilege isolation",
+    "temporary database",
+    "test parent enrolls signer",
+    "no actual inference or external effect",
+    "no system reboot or deadline enforcement",
+    "recovery after confirmed worker death only"
+  ]
+}
