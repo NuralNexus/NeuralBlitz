@@ -1,0 +1,19 @@
+{
+  "source_commit": "28966d907707016b4f1904e907804e8b43330c86",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 9356
+  },
+  "output": "{\"keys\": [\"c0fca669283c1fff4fc20ee70b6f352d6eb42f4340af45ebab90c1a758ba841e\", \"0c320d7d3a384c3d102d9bbf18c90e0a42ee4773e49e8344ee21154030abd3bf\", \"402a99b2a6a152a0abd62e6f9479a15577594a967b4e39f1eba35d051bd7ee7c\"], \"chain\": [{\"grant\": {\"nonce\": \"0\", \"adapter\": \"lfm\", \"prompt_hash\": \"725a6ac2f526e60e7ee3a425c8eba28d0607c66f09b5d47a59ab3158bf0041b3\", \"expiry\": 1797357078, \"budget\": 16}, \"authority_signature\": \"f033daa5ac20af3d34781349fc49d672cde0d08e3b41ab6e46d12838fadd3c18941a6e9e38d579c58f51dfc6e3ee91b9bc7f6851d40bb6e44309d29eac5c0a0d\", \"worker_signature\": \"02741866b9f60e78c15b5a1a2e1814f6b173422efde0d90b4bedf5ce678feb805e741d5f3928921a13a1c35c56698be0d1e81e7c2b650687892580b1ddfb3108\", \"receipt\": {\"grant_hash\": \"23990b4c32e038b00cbc85eeae26a1b426cc1cf31768242af43b6188ca4b77c8\", \"nonce\": \"0\", \"response\": \"{\\\"tokens\\\":2,\\\"ms\\\":580,\\\"response\\\":\\\"288\\\"}\", \"state\": \"REJECTED\"}, \"receipt_signature\": \"53cd82e45902190df18a88a208dcce7ca124e8af9072539a17316a2ae8ee3a30410c72eb6b0cfe22f0ebdd5526ab47c1f596ae95ec4d113b4694765d048b6303\"}, {\"grant\": {\"nonce\": \"1\", \"adapter\": \"qwen\", \"prompt_hash\": \"725a6ac2f526e60e7ee3a425c8eba28d0607c66f09b5d47a59ab3158bf0041b3\", \"expiry\": 1797357081, \"budget\": 16}, \"authority_signature\": \"4087464c557f5a7c14f0303f3f219b17d7046c534a92829763b7040f2e2d2dccb4cfdd13c328e599b401bcc2bc6d3984952cb7ccdcaeb2f22e5cb627cea83f0c\", \"worker_signature\": \"f3294e8f15833ed5077b0b01a163f15beba35cd690959edbbf8936beba466a9b085980607d5703a4d777326f55d61e22811ea499eb78080ceb00d38a1a06df05\", \"receipt\": {\"grant_hash\": \"f6ca4e803c6dc3e88ab6be46e720cd3809239ab04582442ae228e55a09ee3a2a\", \"nonce\": \"1\", \"response\": \"{\\\"tokens\\\":3,\\\"ms\\\":431,\\\"response\\\":\\\"72\\\"}\", \"state\": \"ACCEPTED\"}, \"receipt_signature\": \"9663f8996aaf074dd3e7b85efb484822cb1914413add6f9c0d33578701387f334cda16b288daa9e2f66b04b9e71076b4a2281c9ea746b2aa17d03796cb6a000a\"}]}\n\n",
+  "limitations": [
+    "temporary ledger and keys",
+    "no persistent leases or fencing",
+    "Windows descendant containment not guaranteed by Linux process group",
+    "fixed prompt",
+    "no independent trust root"
+  ]
+}

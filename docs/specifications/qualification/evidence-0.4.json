@@ -1,0 +1,38 @@
+{
+  "schema": "NB-QUAL-PARITY/0.1",
+  "date": "2026-12-15",
+  "source_commit": "76b02f5af8339e7de846c3fea188f40ed5b46cdb",
+  "source_sha256": "23a749244457e6e168b2ae2a696abdb473918ed2e818073c5de010a667d5bda3",
+  "receipt_digest": "1c58dcd9e508918b359dbf3701cd30ca61163e921d54a24ef7bf79ead88cdb6a",
+  "runs": [
+    {
+      "environment": "ChatGPT container",
+      "python": "3.13.5",
+      "platform": "Linux",
+      "checks_passed": 24
+    },
+    {
+      "environment": "NBUS-X",
+      "python": "3.14.4",
+      "platform": "Linux",
+      "checks_passed": 24,
+      "exit_code": 0,
+      "remote_ms": 2262
+    }
+  ],
+  "aggregate": {
+    "race_trials": 40,
+    "competing_attempts": 640,
+    "winners": 40,
+    "duplicate_rejections": 600,
+    "subsequent_replay_rejections": 40
+  },
+  "limitations": [
+    "reference primitives only",
+    "unsigned evidence",
+    "both Linux",
+    "original qualify.py not rerun in both environments",
+    "counts inferred from successful assertions",
+    "digest encoding is restricted JSON, not RFC 8785"
+  ]
+}

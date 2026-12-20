@@ -1,0 +1,14 @@
+{
+  "schema": "NB-PERSISTENT-GOV-REMEDIATION/0.1",
+  "source_commit": "c4f1cbccd6f051cd49431d25018ec39e6678d18e",
+  "executed_source_sha256": "06d315fa9034776e6e5a7bb5e51f594f46ed4f68e065a9456291ff3dc6dd9934",
+  "tests": 12,
+  "failures": 0,
+  "errors": 0,
+  "resource_warnings_reported": 0,
+  "test_seconds": 0.017,
+  "remote_ms": 1359,
+  "exit_code": 0,
+  "prior_evidence": "991adc795d89ae7f739d9a87045ee437182f806f",
+  "limitations": "same-process database reopen; no actual crash, separate signer, live dispatch or production integration; source transfer may add trailing newline"
+}

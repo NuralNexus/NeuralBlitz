@@ -1,0 +1,25 @@
+{
+  "schema": "NB-INFERENCE-EVIDENCE/0.1",
+  "date": "2026-12-15",
+  "model": "qwen2_5-1_5b-instruct-q4_k_m",
+  "runtime": "Jan llama-server Windows",
+  "cpu_threads": 2,
+  "gpu_layers": 0,
+  "context": 512,
+  "prompt": "What is 7 plus 5? Reply with only the number.",
+  "response": "12",
+  "expected": "12",
+  "elapsed_ms": 449,
+  "prompt_tokens": 43,
+  "completion_tokens": 3,
+  "prompt_tokens_per_second": 129.2,
+  "generation_tokens_per_second": 28.81,
+  "first_attempt": "readiness timeout",
+  "second_attempt": "inference succeeded; cleanup initially failed; shell exit 1",
+  "scope": "single isolated inference; no signed grant or federation routing tested",
+  "historical_registry": {
+    "weights": 133,
+    "projections": 23,
+    "header_valid": 156
+  }
+}

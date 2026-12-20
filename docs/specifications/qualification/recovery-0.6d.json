@@ -1,0 +1,37 @@
+{
+  "schema": "NB-MODEL-RECOVERY/0.1",
+  "date": "2026-12-15",
+  "qwen_q6": {
+    "ready": true,
+    "startup_ms": 5681,
+    "response": "72",
+    "ms": 492,
+    "exit_code": 0
+  },
+  "rows": [
+    {
+      "startup_ms": 1621,
+      "exited": false,
+      "model": "LFM2_5-1_2B-Instruct-Q4_K_M",
+      "ready": true
+    },
+    {
+      "ms": 531,
+      "model": "LFM2_5-1_2B-Instruct-Q4_K_M",
+      "response": "288"
+    },
+    {
+      "startup_ms": 25668,
+      "exited": false,
+      "model": "Jan-v3-4b-base-instruct-Q3_K_M",
+      "ready": true
+    },
+    {
+      "ms": 2297,
+      "model": "Jan-v3-4b-base-instruct-Q3_K_M",
+      "response": "72"
+    }
+  ],
+  "diagnostics": "{\"startup_ms\":1621,\"exited\":false,\"model\":\"LFM2_5-1_2B-Instruct-Q4_K_M\",\"ready\":true}\r\n{\"ms\":531,\"model\":\"LFM2_5-1_2B-Instruct-Q4_K_M\",\"response\":\"288\"}\r\n0.01.573.062 I slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1\r\n0.01.573.063 I srv  get_availabl: updating prompt cache\r\n0.01.573.066 I srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000\r\n0.01.573.070 I srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 512 tokens, 8589934592 est)\r\n0.01.573.071 I srv  get_availabl: prompt cache update took 0.01 ms\r\n0.01.573.114 I slot launch_slot_: id  3 | task 0 | processing task, is_child = 0\r\n0.02.097.986 I slot print_timing: id  3 | task 0 | prompt eval time =     487.33 ms /    24 tokens (   20.31 ms per token,    49.25 tokens per second)\r\n0.02.097.995 I slot print_timing: id  3 | task 0 |        eval time =      37.53 ms /     2 tokens (   18.76 ms per token,    53.30 tokens per second)\r\n0.02.097.996 I slot print_timing: id  3 | task 0 |       total time =     524.86 ms /    26 tokens\r\n0.02.097.997 I slot print_timing: id  3 | task 0 |    graphs reused =          1\r\n0.02.098.015 I slot      release: id  3 | task 0 | stop processing: n_tokens = 25, truncated = 0\r\n0.02.098.045 I srv  update_slots: all slots are idle\r\n{\"startup_ms\":25668,\"exited\":false,\"model\":\"Jan-v3-4b-base-instruct-Q3_K_M\",\"ready\":true}\r\n{\"ms\":2297,\"model\":\"Jan-v3-4b-base-instruct-Q3_K_M\",\"response\":\"72\"}\r\n0.25.603.340 I slot get_availabl: id  3 | task -1 | selected slot by LRU, t_last = -1\r\n0.25.603.341 I srv  get_availabl: updating prompt cache\r\n0.25.603.345 I srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000\r\n0.25.603.350 I srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 512 tokens, 8589934592 est)\r\n0.25.603.351 I srv  get_availabl: prompt cache update took 0.01 ms\r\n0.25.603.393 I slot launch_slot_: id  3 | task 0 | processing task, is_child = 0\r\n0.27.893.067 I slot print_timing: id  3 | task 0 | prompt eval time =    1959.33 ms /    22 tokens (   89.06 ms per token,    11.23 tokens per second)\r\n0.27.893.076 I slot print_timing: id  3 | task 0 |        eval time =     330.36 ms /     3 tokens (  110.12 ms per token,     9.08 tokens per second)\r\n0.27.893.077 I slot print_timing: id  3 | task 0 |       total time =    2289.69 ms /    25 tokens\r\n0.27.893.078 I slot print_timing: id  3 | task 0 |    graphs reused =          2\r\n0.27.893.097 I slot      release: id  3 | task 0 | stop processing: n_tokens = 24, truncated = 0\r\n0.27.893.129 I srv  update_slots: all slots are idle\r\n\n",
+  "scope": "isolated CPU worker; one prompt per recovered model"
+}

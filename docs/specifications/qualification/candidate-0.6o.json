@@ -1,0 +1,57 @@
+{
+  "schema": "NB-ICS-CANDIDATE/0.6-O",
+  "scope": "eight reference suites only",
+  "sources": [
+    {
+      "name": "routing.py",
+      "commit": "6e879e33fb82f170dfc0c80b89c5df3ab2db7bef",
+      "sha256": "914b19f0d6d8d7b14e193e8bb6d01f67f06fa13e8fb15e5e4a1fb058d4323569"
+    },
+    {
+      "name": "persistent_governance_fixed.py",
+      "commit": "c4f1cbccd6f051cd49431d25018ec39e6678d18e",
+      "sha256": "b177eeaf247486b2f8248eed3b09d2799355aab3b2672683a718e5f8e4e3f76f"
+    },
+    {
+      "name": "process_governance.py",
+      "commit": "ec7a8d8b42ad3692310b8dc28e3407cda90f3295",
+      "sha256": "b7e1cbb86b07370cca2b13fe904f1e1c809521ac40656d21d9508f145756fc68"
+    },
+    {
+      "name": "lease_governance.py",
+      "commit": "35ef827406ab276753e399cdbcb7f88c66259ed9",
+      "sha256": "d05bdcb22e05c386b46694e4fff9193c514527d46cf5f5715560423489f02053"
+    },
+    {
+      "name": "unified_controller.py",
+      "commit": "87d493d33748592fbe8f529794769905b350057e",
+      "sha256": "4f057774471b321f6a7dffa1b36362572d0dfbf6062c91548a959e5c5ae06e3c"
+    },
+    {
+      "name": "transactional_kernel.py",
+      "commit": "20486f7b217deebabfa3fd058e5b3cc68271b37d",
+      "sha256": "de0a3596e644d1bedcdd09b960a9bbb01caab35479f68c814b5e2e6592101fb1"
+    },
+    {
+      "name": "authority_fixed.py",
+      "commit": "81472456419423624a9419d842d2f16698e66132",
+      "sha256": "1604205b600768c44b9c48d46d9f8294ed63c8c6db26861a7915bcbaeafabffd"
+    },
+    {
+      "name": "qualify_fixed.py",
+      "commit": "313a5f801494ba5565b31178689d1580577468b2",
+      "sha256": "f4dbaacf4101cc6c0d0a45374bbd01fc49ac3e4002e96ab39b34669f14d39d4b"
+    }
+  ],
+  "normalization": "UTF-8, trailing whitespace stripped then one LF",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 4934
+  },
+  "resource_warning_gate": "grep ResourceWarning: in combined output",
+  "output": "1604205b600768c44b9c48d46d9f8294ed63c8c6db26861a7915bcbaeafabffd  authority_fixed.py\nd05bdcb22e05c386b46694e4fff9193c514527d46cf5f5715560423489f02053  lease_governance.py\nb177eeaf247486b2f8248eed3b09d2799355aab3b2672683a718e5f8e4e3f76f  persistent_governance_fixed.py\nb7e1cbb86b07370cca2b13fe904f1e1c809521ac40656d21d9508f145756fc68  process_governance.py\nf4dbaacf4101cc6c0d0a45374bbd01fc49ac3e4002e96ab39b34669f14d39d4b  qualify_fixed.py\n914b19f0d6d8d7b14e193e8bb6d01f67f06fa13e8fb15e5e4a1fb058d4323569  routing.py\nde0a3596e644d1bedcdd09b960a9bbb01caab35479f68c814b5e2e6592101fb1  transactional_kernel.py\n4f057774471b321f6a7dffa1b36362572d0dfbf6062c91548a959e5c5ae06e3c  unified_controller.py\ntest_budget (routing.Tests.test_budget) ... ok\ntest_expiry (routing.Tests.test_expiry) ... ok\ntest_fallback (routing.Tests.test_fallback) ... ok\ntest_invalid (routing.Tests.test_invalid) ... ok\ntest_model_binding (routing.Tests.test_model_binding) ... ok\ntest_prompt_binding (routing.Tests.test_prompt_binding) ... ok\ntest_replay (routing.Tests.test_replay) ... ok\ntest_signature (routing.Tests.test_signature) ... ok\ntest_timeout (routing.Tests.test_timeout) ... ok\ntest_valid (routing.Tests.test_valid) ... ok\ntest_chain (persistent_governance_fixed.Tests.test_chain) ... ok\ntest_completion (persistent_governance_fixed.Tests.test_completion) ... ok\ntest_expiry (persistent_governance_fixed.Tests.test_expiry) ... ok\ntest_recovery (persistent_governance_fixed.Tests.test_recovery) ... ok\ntest_reorder (persistent_governance_fixed.Tests.test_reorder) ... ok\ntest_restart (persistent_governance_fixed.Tests.test_restart) ... ok\ntest_revoked (persistent_governance_fixed.Tests.test_revoked) ... ok\ntest_rogue (persistent_governance_fixed.Tests.test_rogue) ... ok\ntest_rotation (persistent_governance_fixed.Tests.test_rotation) ... ok\ntest_tamper (persistent_governance_fixed.Tests.test_tamper) ... ok\ntest_truncate (persistent_governance_fixed.Tests.test_truncate) ... ok\ntest_types (persistent_governance_fixed.Tests.test_types) ... ok\ntest_concurrent (process_governance.Tests.test_concurrent) ... ok\ntest_cross_process_replay (process_governance.Tests.test_cross_process_replay) ... ok\ntest_killed_worker (process_governance.Tests.test_killed_worker) ... ok\ntest_revocation_cross_process (process_governance.Tests.test_revocation_cross_process) ... ok\ntest_completed (lease_governance.Tests.test_completed) ... ok\ntest_deadline (lease_governance.Tests.test_deadline) ... ok\ntest_fence (lease_governance.Tests.test_fence) ... ok\ntest_owner (lease_governance.Tests.test_owner) ... ok\ntest_race (lease_governance.Tests.test_race) ... ok\ntest_recovery (lease_governance.Tests.test_recovery) ... ok\ntest_renew (lease_governance.Tests.test_renew) ... ok\ntest_timeout (lease_governance.Tests.test_timeout) ... ok\ntest_error (unified_controller.Tests.test_error) ... ok\ntest_fallback (unified_controller.Tests.test_fallback) ... ok\ntest_model (unified_controller.Tests.test_model) ... ok\ntest_prompt (unified_controller.Tests.test_prompt) ... ok\ntest_replay (unified_controller.Tests.test_replay) ... ok\ntest_success (unified_controller.Tests.test_success) ... ok\ntest_timeout (unified_controller.Tests.test_timeout) ... ok\ntest_adapter (transactional_kernel.Tests.test_adapter) ... ok\ntest_expired (transactional_kernel.Tests.test_expired) ... ok\ntest_fallback (transactional_kernel.Tests.test_fallback) ... ok\ntest_receipt (transactional_kernel.Tests.test_receipt) ... ok\ntest_replay (transactional_kernel.Tests.test_replay) ... ok\ntest_timeout (transactional_kernel.Tests.test_timeout) ... ok\ntest_worker (transactional_kernel.Tests.test_worker) ... ok\ntest_capability (authority_fixed.Tests.test_capability) ... ok\ntest_concurrent (authority_fixed.Tests.test_concurrent) ... ok\ntest_effect (authority_fixed.Tests.test_effect) ... ok\ntest_expired (authority_fixed.Tests.test_expired) ... ok\ntest_modified (authority_fixed.Tests.test_modified) ... ok\ntest_pin (authority_fixed.Tests.test_pin) ... ok\ntest_receipt (authority_fixed.Tests.test_receipt) ... ok\ntest_replay (authority_fixed.Tests.test_replay) ... ok\ntest_revoked (authority_fixed.Tests.test_revoked) ... ok\ntest_rogue_signer (authority_fixed.Tests.test_rogue_signer) ... ok\ntest_schema (authority_fixed.Tests.test_schema) ... ok\ntest_valid (authority_fixed.Tests.test_valid) ... ok\ntest_arithmetic (qualify_fixed.Qualification.test_arithmetic) ... ok\ntest_atomic_consume_and_replay (qualify_fixed.Qualification.test_atomic_consume_and_replay) ... ok\ntest_file (qualify_fixed.Qualification.test_file) ... ok\ntest_invalid_json (qualify_fixed.Qualification.test_invalid_json) ... ok\ntest_json (qualify_fixed.Qualification.test_json) ... ok\ntest_numeric (qualify_fixed.Qualification.test_numeric) ... ok\ntest_rollback (qualify_fixed.Qualification.test_rollback) ... ok\ntest_sha256 (qualify_fixed.Qualification.test_sha256) ... ok\n\n----------------------------------------------------------------------\nRan 68 tests in 3.024s\n\nOK\n\n"
+}

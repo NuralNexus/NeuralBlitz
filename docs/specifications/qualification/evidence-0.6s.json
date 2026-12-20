@@ -1,0 +1,18 @@
+{
+  "source_commit": "86dafeaf4c02d75b0eccb6ba1cc93ecc03a6115e",
+  "execution": {
+    "kind": "exec",
+    "host": "nbus-x",
+    "exitCode": 0,
+    "timedOut": false,
+    "truncated": false,
+    "durationMs": 1608
+  },
+  "output": "fe66b6e268fc200bf422bd318e6f2a29ba41fddb5f06711828c340505479b82e  /tmp/tmp.Qr3dxdiyQL/s.py\ntest_anchor (__main__.Tests.test_anchor) ... ok\ntest_deadline (__main__.Tests.test_deadline) ... ok\ntest_fence (__main__.Tests.test_fence) ... ok\ntest_key (__main__.Tests.test_key) ... ok\ntest_link (__main__.Tests.test_link) ... ok\ntest_owner (__main__.Tests.test_owner) ... ok\ntest_reorder (__main__.Tests.test_reorder) ... ok\ntest_replay (__main__.Tests.test_replay) ... ok\ntest_response (__main__.Tests.test_response) ... ok\ntest_truncate (__main__.Tests.test_truncate) ... ok\ntest_valid (__main__.Tests.test_valid) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.012s\n\nOK\n\n",
+  "limitations": [
+    "same host separate process",
+    "keys and anchor derived from committed evidence not independent trust",
+    "tampering without re-signing",
+    "no new inference or lease recovery"
+  ]
+}
